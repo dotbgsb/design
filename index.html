@@ -30,7 +30,8 @@
     <a href="#use">use it</a>
   </nav>
   <div class="surface">
-    <span id="surface-label">screen</span>
+    <select id="lang" class="lang" aria-label="language" data-no-i18n></select>
+    <span id="surface-label" data-no-i18n>screen</span>
     <button class="b-toggle" id="surface" role="switch" aria-checked="false" aria-label="Paper surface"></button>
   </div>
 </header>
@@ -57,7 +58,7 @@
 
   <section class="section" id="principles">
     <div class="b-section-title"><span class="n">01</span> principles</div>
-    <h2 class="b-display">Six rules. No exceptions.</h2>
+    <h2 class="b-display">Seven rules. No exceptions.</h2>
     <p class="section__lead">The design follows the business model. We do not trick people, so the interface never hides, nags or rushes.</p>
     <div class="grid grid--3">
       <article class="b-card principle"><div class="num">01</div><h3>Respect first</h3><p>No ads, no fake timers, no guilt pop-ups. Every screen works for the user, not against them.</p></article>
@@ -65,7 +66,8 @@
       <article class="b-card principle"><div class="num">03</div><h3>Loud where it matters</h3><p>Big type and mustard mark the one thing to do next. Everything else stays quiet and dim.</p></article>
       <article class="b-card principle"><div class="num">04</div><h3>Say what it does</h3><p>Labels name the action: SAVE, EXPORT, BUY SKIN PACK. No vague "Continue" before a payment.</p></article>
       <article class="b-card principle"><div class="num">05</div><h3>Play is the point</h3><p>Game language everywhere: levels, patch notes, side quests. Serious tools can still be fun.</p></article>
-      <article class="b-card principle bg-screen" style="--frame-color: var(--mustard); --shadow-color: var(--mustard-deep)"><div class="num">//</div><h3>Core is free</h3><p>A user who never pays gets the full app. Add-ons are extras: skins, sound packs, themes, bonus levels.</p></article>
+      <article class="b-card principle"><div class="num">06</div><h3>Speaks your language</h3><p>Translations are core. Every release ships in the 10 most spoken languages: apps, this site, patch notes and every message.</p></article>
+      <article class="b-card principle bg-screen" style="--frame-color: var(--mustard); --shadow-color: var(--mustard-deep); grid-column: 1 / -1"><div class="num">//</div><h3>Core is free</h3><p>A user who never pays gets the full app. Add-ons are extras: skins, sound packs, themes, bonus levels.</p></article>
     </div>
   </section>
 
@@ -381,5 +383,6 @@ pub const SCREEN: Color32 = Color32::from_rgb(<span class="a">0x0D, 0x0E, 0x0F</
 </div></footer>
 
 <script src="site.js"></script>
+<script src="i18n.js"></script>
 </body>
 </html>

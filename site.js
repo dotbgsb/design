@@ -1,4 +1,5 @@
 const $ = (s, r = document) => r.querySelector(s);
+const t = (s) => (window.t ? window.t(s) : s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
 const SWATCHES = {
@@ -194,7 +195,7 @@ play.addEventListener("click", () => {
   if (playing) {
     clearInterval(playing);
     playing = null;
-    play.innerHTML = "&#9654; play";
+    play.innerHTML = t("▶ play");
     return;
   }
   let step = 0;
@@ -205,7 +206,7 @@ play.addEventListener("click", () => {
     clearInterval(playing);
     playing = setInterval(run, 60000 / bpm / 2);
   };
-  play.innerHTML = "&#9632; stop";
+  play.innerHTML = "&#9632; " + t("stop");
   playing = setInterval(run, 0);
 });
 
@@ -216,7 +217,7 @@ const toast = (msg) => {
   $("#toasts").append(t);
   setTimeout(() => t.remove(), 2400);
 };
-$("#toast-btn").addEventListener("click", () => toast("saved. good good good."));
+$("#toast-btn").addEventListener("click", () => toast(t("saved. good good good.")));
 
 const wipe = $("#wipe");
 $("#wipe-btn").addEventListener("click", () => {
@@ -238,13 +239,14 @@ const setSurface = (paper) => {
   document.documentElement.toggleAttribute("data-surface", false);
   if (paper) document.documentElement.setAttribute("data-surface", "paper");
   surface.setAttribute("aria-checked", paper);
-  $("#surface-label").textContent = paper ? "paper" : "screen";
+  $("#surface-label").textContent = t(paper ? "paper" : "screen");
   try { localStorage.setItem("bgsb-surface", paper ? "paper" : "screen"); } catch {}
 };
 surface.addEventListener("click", () => setSurface(surface.getAttribute("aria-checked") !== "true"));
 let stored = null;
 try { stored = localStorage.getItem("bgsb-surface"); } catch {}
 setSurface(stored ? stored === "paper" : document.documentElement.getAttribute("data-surface") === "paper");
+document.addEventListener("bgsb:lang", () => setSurface(surface.getAttribute("aria-checked") === "true"));
 
 const TOKENS = [
   ["--mustard", "#E1AD01", "primary accent, logo"],
