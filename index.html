@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.bgsb design system</title>
+<meta name="description" content="The visual language of .bgsb: bring good sh*t back.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="bgsb.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="b-wipe" id="wipe"></div>
+<div class="toast-zone" id="toasts"></div>
+
+<header class="topbar">
+  <a href="#top" aria-label=".bgsb home"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></a>
+  <nav>
+    <a href="#principles">principles</a>
+    <a href="#logo">logo</a>
+    <a href="#color">color</a>
+    <a href="#type">type</a>
+    <a href="#shape">shape</a>
+    <a href="#components">components</a>
+    <a href="#money">money</a>
+    <a href="#motion">motion</a>
+    <a href="#voice">voice</a>
+    <a href="#use">use it</a>
+  </nav>
+  <div class="surface">
+    <span id="surface-label">screen</span>
+    <button class="b-toggle" id="surface" role="switch" aria-checked="false" aria-label="Paper surface"></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero b-rise">
+    <div class="hero__top"><b>00</b> // design system <span>v0.1</span><span class="b-led is-on"></span></div>
+    <div class="hero__body">
+      <div class="b-halftone"></div>
+      <div class="b-stripes hero__stripe"></div>
+      <div class="hero__mark"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></div>
+      <div class="hero__tag">
+        <span class="b-banner">bring good sh*t back</span>
+        <span class="b-badge"><span>LV</span><span>01</span><span>// identity</span></span>
+      </div>
+      <p class="hero__lead">Apps and games you already know. <em>No ads.</em> <em>Core features free.</em> Paid add-ons only for extras. This page is the visual language every .bgsb app follows.</p>
+    </div>
+    <div class="b-corner">
+      <div class="hero__foot"><span class="b-kbd">?</span> loud on the outside, honest on the inside</div>
+      <div class="hero__big">.b</div>
+    </div>
+  </section>
+
+  <section class="section" id="principles">
+    <div class="b-section-title"><span class="n">01</span> principles</div>
+    <h2 class="b-display">Six rules. No exceptions.</h2>
+    <p class="section__lead">The design follows the business model. We do not trick people, so the interface never hides, nags or rushes.</p>
+    <div class="grid grid--3">
+      <article class="b-card principle"><div class="num">01</div><h3>Respect first</h3><p>No ads, no fake timers, no guilt pop-ups. Every screen works for the user, not against them.</p></article>
+      <article class="b-card principle"><div class="num">02</div><h3>Feels like hardware</h3><p>Keys press down. Knobs turn. Screens glow. Every control gives clear physical feedback.</p></article>
+      <article class="b-card principle"><div class="num">03</div><h3>Loud where it matters</h3><p>Big type and mustard mark the one thing to do next. Everything else stays quiet and dim.</p></article>
+      <article class="b-card principle"><div class="num">04</div><h3>Say what it does</h3><p>Labels name the action: SAVE, EXPORT, BUY SKIN PACK. No vague "Continue" before a payment.</p></article>
+      <article class="b-card principle"><div class="num">05</div><h3>Play is the point</h3><p>Game language everywhere: levels, patch notes, side quests. Serious tools can still be fun.</p></article>
+      <article class="b-card principle bg-screen" style="--frame-color: var(--mustard); --shadow-color: var(--mustard-deep)"><div class="num">//</div><h3>Core is free</h3><p>A user who never pays gets the full app. Add-ons are extras: skins, sound packs, themes, bonus levels.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="logo">
+    <div class="b-section-title"><span class="n">02</span> logo</div>
+    <h2 class="b-display">The dot comes first.</h2>
+    <p class="section__lead">The logo is the wordmark <code>.bgsb</code> in Space Mono Bold, lowercase, mustard on black. It is text, so it works as an app icon, a favicon and a splash screen.</p>
+    <div class="grid grid--4">
+      <div><div class="logo-tile" style="background:#000;color:var(--mustard)"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></div><p class="logo-cap"><b>Primary.</b> Mustard on black. Use this one by default.</p></div>
+      <div><div class="logo-tile" style="background:var(--mustard);color:#000"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></div><p class="logo-cap"><b>Inverted.</b> Black on mustard. For stickers, banners and store art.</p></div>
+      <div><div class="logo-tile" style="background:var(--paper);color:var(--ink)"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></div><p class="logo-cap"><b>Paper.</b> Ink on paper. For print and light documents.</p></div>
+      <div><div class="logo-tile space" style="color:var(--mustard)"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></div><p class="logo-cap"><b>Clear space.</b> Keep a margin of one dot width on all sides. Minimum width: 48 px.</p></div>
+    </div>
+    <div class="demo-label">do not</div>
+    <div class="grid grid--4">
+      <div><div class="logo-tile bad" style="background:#000;color:var(--signal-blue)"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></div><p class="logo-cap">Change the color.</p></div>
+      <div><div class="logo-tile bad" style="background:#000;color:var(--mustard)"><span style="display:block;width:80%;transform:scaleX(1.5) "><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></span></div><p class="logo-cap">Stretch it.</p></div>
+      <div><div class="logo-tile bad" style="background:#000;color:var(--mustard);font:700 2.4rem var(--font-mono)">BGSB</div><p class="logo-cap">Drop the dot or use capitals.</p></div>
+      <div><div class="logo-tile bad b-halftone" style="background-color:var(--mustard-soft);--dot:rgba(0,0,0,.5);color:var(--mustard)"><svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg></div><p class="logo-cap">Put it on low contrast or busy backgrounds.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="color">
+    <div class="b-section-title"><span class="n">03</span> color</div>
+    <h2 class="b-display">Mustard and black.</h2>
+    <p class="section__lead">Black is the stage. Mustard is the light. Paper is the second surface for documents and calm screens. Signal colors are for state only, never decoration. Click a swatch to copy it.</p>
+    <div class="demo-label">brand</div>
+    <div class="grid grid--4" data-swatches="brand"></div>
+    <div class="demo-label">screen surface</div>
+    <div class="grid grid--4" data-swatches="screen"></div>
+    <div class="demo-label">paper surface</div>
+    <div class="grid grid--4" data-swatches="paper"></div>
+    <div class="demo-label">signals (from the knobs)</div>
+    <div class="grid grid--4" data-swatches="signal"></div>
+    <div class="ratio" aria-label="Color ratio">
+      <div style="flex:60;background:#000;color:var(--screen-dim)">60 black</div>
+      <div style="flex:25;background:var(--screen-3);color:var(--screen-ink)">25 grays</div>
+      <div style="flex:10;background:var(--mustard);color:#000">10 mustard</div>
+      <div style="flex:5;background:var(--signal-red)"></div>
+    </div>
+    <div class="demo-label">two surfaces</div>
+    <div class="surfaces">
+      <div class="bg-screen">
+        <span class="b-kicker b-hl">screen</span>
+        <h3 class="b-heading" style="font-size:var(--t-xl)">Play mode.</h3>
+        <p class="b-comment">games, players, creative tools, anything used at night</p>
+        <div class="demo"><button class="b-key b-key--accent">play</button><button class="b-key">options</button></div>
+      </div>
+      <div class="bg-paper">
+        <span class="b-kicker b-hl">paper</span>
+        <h3 class="b-heading" style="font-size:var(--t-xl)">Read mode.</h3>
+        <p class="b-comment">settings, docs, patch notes, receipts, utilities</p>
+        <div class="demo"><button class="b-key b-key--accent">save</button><button class="b-key b-key--pad">cancel</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="type">
+    <div class="b-section-title"><span class="n">04</span> type</div>
+    <h2 class="b-display">Three voices.</h2>
+    <p class="section__lead">Mono is the default voice: the logo, the UI and the body text. Anton shouts the headline. Space Grotesk carries longer sentences. All three are free fonts (SIL Open Font License).</p>
+    <div class="b-card"><div class="b-card__head">specimen <strong>// type scale</strong></div><div class="b-card__body">
+      <div class="type-row"><div class="meta"><b>display</b>Anton 400, uppercase<br>clamp(56-128 px), lh 0.9</div><div class="b-display" style="font-size:var(--t-3xl)">Game over.</div></div>
+      <div class="type-row"><div class="meta"><b>heading</b>Space Grotesk 700<br>32 px, -0.02em</div><div class="b-heading" style="font-size:var(--t-xl)">Welcome back, player one.</div></div>
+      <div class="type-row"><div class="meta"><b>lead</b>Space Grotesk 400<br>20 px, lh 1.45</div><div style="font:400 var(--t-lg)/1.45 var(--font-sans)">Your save is local. Your progress is yours. Nothing waits for a timer.</div></div>
+      <div class="type-row"><div class="meta"><b>body</b>Space Mono 400<br>15 px, lh 1.6</div><div>Pick a level. Beat the level. Unlock the next one. No energy bar.</div></div>
+      <div class="type-row"><div class="meta"><b>kicker</b>Space Mono 700, caps<br>11 px, +0.2em</div><div class="b-kicker">patch 3.0.0 // birthday update</div></div>
+      <div class="type-row"><div class="meta"><b>comment</b>Space Mono 400<br>dim, mustard slashes</div><div class="b-comment">side_quest: find the hidden room</div></div>
+      <div class="type-row"><div class="meta"><b>readout</b>7-segment, LCD only<br>numbers, tempo, scores</div><div class="b-lcd" style="justify-self:start"><span class="b-seg lcd-big" data-seg="1337"></span></div></div>
+    </div></div>
+  </section>
+
+  <section class="section" id="shape">
+    <div class="b-section-title"><span class="n">05</span> shape &amp; depth</div>
+    <h2 class="b-display">Hard edges. Real weight.</h2>
+    <p class="section__lead">Depth comes from solid, offset shadows. No blur, no gradients on surfaces. Paper things have square corners and an ink frame. Things you press have round corners and a ledge under them.</p>
+    <div class="grid grid--4">
+      <div class="b-card" style="min-height:150px"><div class="b-card__body"><span class="b-kicker b-hl">frame</span><p style="margin-top:8px;font-size:var(--t-sm)">2 px border, 0 radius, 6 px hard drop. Cards, dialogs, tiles.</p></div></div>
+      <div class="b-panel" style="min-height:150px"><span class="b-kicker b-hl">panel</span><p style="margin-top:8px;font-size:var(--t-sm)">14 px radius, 3 px ledge. Groups of controls.</p></div>
+      <div style="display:grid;place-items:center;min-height:150px;background:var(--surface-2);border:var(--frame) dashed var(--line)"><button class="b-key b-key--pad b-key--lg"><span class="b-led is-on"></span>&nbsp;&nbsp;key</button></div>
+      <div class="b-cut-tr bg-screen" style="min-height:150px;padding:var(--s-5);background:var(--mustard);color:#000"><span class="b-kicker">cut corner</span><p style="margin-top:8px;font-size:var(--t-sm)">28 px diagonal cut. Hero art, splash, badges.</p></div>
+    </div>
+    <div class="demo-label">tokens</div>
+    <div class="demo" style="font-size:var(--t-sm)">
+      <span class="b-tag b-tag--outline">frame 2px</span>
+      <span class="b-tag b-tag--outline">r-key 6px</span>
+      <span class="b-tag b-tag--outline">r-panel 14px</span>
+      <span class="b-tag b-tag--outline">r-device 22px</span>
+      <span class="b-tag b-tag--outline">drop 6px</span>
+      <span class="b-tag b-tag--outline">press 3px</span>
+      <span class="b-tag b-tag--outline">grid 4px</span>
+    </div>
+    <div class="demo-label">texture</div>
+    <div class="grid grid--3">
+      <div class="b-halftone" style="height:120px;border:var(--frame) solid var(--line)"></div>
+      <div style="height:120px;border:var(--frame) solid var(--line);position:relative"><div class="b-stripes" style="position:absolute;inset:0"></div></div>
+      <div style="height:120px;border:var(--frame) solid var(--line);display:flex;flex-direction:column;justify-content:flex-end"><div class="b-corner"></div></div>
+    </div>
+    <p class="logo-cap" style="margin-top:var(--s-3)">Halftone dots, scan stripes and the diagonal band. Use one texture per screen, at low strength.</p>
+  </section>
+
+  <section class="section" id="components">
+    <div class="b-section-title"><span class="n">06</span> components</div>
+    <h2 class="b-display">Press everything.</h2>
+    <p class="section__lead">The components live in <code>bgsb.css</code>. All of them read the surface tokens, so they work on screen and paper. Try the keys, the knobs and the pads.</p>
+
+    <div class="grid grid--2">
+      <div class="b-card"><div class="b-card__head">keys <strong>// b-key</strong></div><div class="b-card__body">
+        <div class="demo-label">variants</div>
+        <div class="demo">
+          <button class="b-key b-key--accent">play</button>
+          <button class="b-key">options</button>
+          <button class="b-key b-key--pad">pad</button>
+          <button class="b-key b-key--ghost">back</button>
+          <button class="b-key b-key--signal">delete</button>
+        </div>
+        <div class="demo-label">sizes and latch</div>
+        <div class="demo">
+          <button class="b-key b-key--sm">sm</button>
+          <button class="b-key">md</button>
+          <button class="b-key b-key--lg">lg</button>
+          <button class="b-key b-key--pad" data-latch aria-pressed="true"><span class="b-led is-on"></span>&nbsp;&nbsp;metro</button>
+          <button class="b-key" data-latch aria-pressed="false"><span class="b-led"></span>&nbsp;&nbsp;loop</button>
+        </div>
+        <div class="demo-label">hints</div>
+        <div class="demo">
+          <span class="b-hint"><span class="b-kbd">space</span> play</span>
+          <span class="b-hint"><span class="b-kbd">R</span> record</span>
+          <span class="b-hint"><span class="b-kbd">esc</span> back</span>
+        </div>
+      </div></div>
+
+      <div class="b-card"><div class="b-card__head">labels <strong>// b-tag, b-badge</strong></div><div class="b-card__body">
+        <div class="demo-label">tags</div>
+        <div class="demo">
+          <span class="b-tag">ink</span>
+          <span class="b-tag b-tag--accent">new</span>
+          <span class="b-tag b-tag--outline">beta</span>
+          <span class="b-tag b-tag--signal">live</span>
+          <span class="b-tag b-tag--lime">free</span>
+          <span class="b-tag b-tag--accent b-tag--tilt">the</span>
+        </div>
+        <div class="demo-label">level badge</div>
+        <div class="demo"><span class="b-badge"><span>LV</span><span>30</span><span>// mello</span></span></div>
+        <div class="demo-label">banner</div>
+        <div class="demo"><span class="b-banner">patch 1.2.0 // winter update</span></div>
+        <div class="demo-label">section title</div>
+        <div class="b-section-title"><span class="n">03</span> details</div>
+      </div></div>
+
+      <div class="b-card"><div class="b-card__head">readout <strong>// b-lcd, b-seg</strong></div><div class="b-card__body">
+        <div class="b-lcd">
+          <div class="lcd-row">
+            <span class="b-seg lcd-big" id="clock" data-seg="12:00"></span>
+            <div class="lcd-side"><span class="b-hl">TIME</span><br>LOCAL 24H<br><span class="b-led is-on"></span> <span class="b-led"></span> <span class="b-led"></span> <span class="b-led"></span></div>
+          </div>
+          <hr class="b-dashed" style="--line:var(--screen-line)">
+          <div style="font-size:var(--t-xs);color:var(--screen-dim)">A-01 &nbsp; SURDO &nbsp; <span class="b-hl">samba beat in A01</span><span class="b-cursor"></span></div>
+        </div>
+        <div class="demo-label">tabs</div>
+        <div class="b-tabs" role="tablist">
+          <button role="tab" aria-selected="true">pad</button>
+          <button role="tab" aria-selected="false">seq</button>
+          <button role="tab" aria-selected="false">song</button>
+          <button role="tab" aria-selected="false">mood</button>
+        </div>
+      </div></div>
+
+      <div class="b-card"><div class="b-card__head">stats <strong>// b-meter, b-table</strong></div><div class="b-card__body">
+        <dl class="b-table stats" style="margin:0">
+          <div><dt>speed</dt><dd style="margin:0"><span class="b-meter" data-meter="7"></span></dd></div>
+          <div><dt>grip</dt><dd style="margin:0"><span class="b-meter" data-meter="4"></span></dd></div>
+          <div><dt>boost</dt><dd style="margin:0"><span class="b-meter" data-meter="9" data-hot="8"></span></dd></div>
+        </dl>
+        <hr class="b-dashed">
+        <dl class="b-table" style="margin:0">
+          <div><dt>host:</dt><dd style="margin:0">.bgsb</dd></div>
+          <div><dt>ads:</dt><dd style="margin:0">none</dd></div>
+          <div><dt>core:</dt><dd style="margin:0">free forever</dd></div>
+        </dl>
+      </div></div>
+
+      <div class="b-card"><div class="b-card__head">lists <strong>// b-list</strong></div><div class="b-card__body">
+        <div class="grid grid--2" style="gap:var(--s-4)">
+          <div><div class="b-kicker" style="margin-bottom:6px">you get</div><ul class="b-list"><li>every level</li><li>local saves</li><li>no ads</li></ul></div>
+          <div><div class="b-kicker" style="margin-bottom:6px">objective</div><ul class="b-list b-list--prompt"><li>pick a song</li><li>hit the pads</li><li>export it</li></ul></div>
+        </div>
+      </div></div>
+
+      <div class="b-card"><div class="b-card__head">form <strong>// b-input, b-toggle</strong></div><div class="b-card__body">
+        <label class="b-kicker" for="nick" style="display:block;margin-bottom:6px">player name</label>
+        <input class="b-input" id="nick" placeholder="type here_" autocomplete="off">
+        <div class="demo" style="margin-top:var(--s-4)">
+          <button class="b-toggle" role="switch" aria-checked="true" aria-label="Sound" data-switch></button><span style="font-size:var(--t-sm)">sound</span>
+          <button class="b-toggle" role="switch" aria-checked="false" aria-label="Haptics" data-switch></button><span style="font-size:var(--t-sm)">haptics</span>
+        </div>
+        <div class="demo" style="margin-top:var(--s-4)"><button class="b-key b-key--accent" id="toast-btn">save</button><span class="b-comment">shows a toast</span></div>
+      </div></div>
+    </div>
+
+    <div class="demo-label" style="margin-top:var(--s-7)">device // knobs, pads, keys together</div>
+    <div class="device">
+      <div class="grid grid--2" style="align-items:start">
+        <div>
+          <div class="b-lcd"><div class="lcd-row"><span class="b-seg lcd-big" id="bpm" data-seg="120.0"></span><div class="lcd-side"><span class="b-hl">BPM</span><br>A01 16 ST</div></div></div>
+          <div class="silk">params</div>
+          <div class="knobs" style="justify-content:space-between">
+            <div class="knob-unit"><div class="b-knob b-knob--blue" data-knob="tempo" style="--v:.4"></div><span class="k">tempo</span><span class="v">--</span></div>
+            <div class="knob-unit"><div class="b-knob b-knob--green" style="--v:.2"></div><span class="k">swing</span><span class="v">--</span></div>
+            <div class="knob-unit"><div class="b-knob b-knob--white" style="--v:.65"></div><span class="k">pitch</span><span class="v">--</span></div>
+            <div class="knob-unit"><div class="b-knob" style="--v:.8"></div><span class="k">gain</span><span class="v">--</span></div>
+          </div>
+          <div class="silk">transport</div>
+          <div class="demo"><button class="b-key b-key--lg" id="play">&#9654; play</button><button class="b-key b-key--lg"><span class="b-led b-led--red is-on"></span>&nbsp; rec</button><button class="b-key b-key--lg">chop</button></div>
+        </div>
+        <div>
+          <div class="silk">pads</div>
+          <div class="pads" id="pads"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="money">
+    <div class="b-section-title"><span class="n">07</span> money</div>
+    <h2 class="b-display">Honest store.</h2>
+    <p class="section__lead">The store is part of the design system because the business model is the brand. Every store screen shows what is free, what costs money, and the full price. The free option is always visible and never shamed.</p>
+    <div class="store">
+      <article class="b-card"><div class="b-card__head">core <strong>// included</strong></div><div class="b-card__body">
+        <span class="b-tag b-tag--lime" style="align-self:flex-start">free</span>
+        <div class="price">$0 <small>forever</small></div>
+        <ul class="b-list"><li>every level and feature</li><li>local save, export</li><li>no ads, no account</li></ul>
+        <button class="b-key b-key--pad">you have this</button>
+      </div></article>
+      <article class="b-card" style="--frame-color:var(--mustard);--shadow-color:var(--mustard)"><div class="b-card__head">add-on <strong>// cosmetic</strong></div><div class="b-card__body">
+        <span class="b-tag b-tag--accent" style="align-self:flex-start">add-on</span>
+        <div class="price">$1.99 <small>once</small></div>
+        <ul class="b-list"><li>neon skin pack</li><li>12 skins, 3 themes</li><li>no gameplay change</li></ul>
+        <button class="b-key b-key--accent">buy neon pack $1.99</button>
+      </div></article>
+      <article class="b-card"><div class="b-card__head">support <strong>// optional</strong></div><div class="b-card__body">
+        <span class="b-tag b-tag--outline" style="align-self:flex-start">tip jar</span>
+        <div class="price">$3 <small>once</small></div>
+        <ul class="b-list b-list--minus"><li>unlocks nothing</li><li>a thank-you screen</li><li>keeps the lights on</li></ul>
+        <button class="b-key">tip $3</button>
+      </div></article>
+    </div>
+    <div class="dodont" style="margin-top:var(--s-6)">
+      <div class="do"><span class="b-kicker">do</span><ul><li>Put the full price on the buy button.</li><li>Show what the add-on changes with a preview.</li><li>Offer a one-time price first. Subscriptions only for real ongoing cost.</li><li>Let users restore purchases in one tap.</li></ul></div>
+      <div class="dont dont"><span class="b-kicker">don't</span><ul><li>Lock a core feature behind a paywall.</li><li>Use countdowns, "only 2 left" or fake discounts.</li><li>Use soft currency that hides the real price.</li><li>Shame the free path ("No thanks, I like losing").</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="motion">
+    <div class="b-section-title"><span class="n">08</span> motion</div>
+    <h2 class="b-display">Fast in, soft land.</h2>
+    <p class="section__lead">Motion confirms an action. It never delays one. Things arrive fast and settle softly (ease out). Screen changes use a mustard wipe. Respect the reduced motion setting.</p>
+    <div class="grid grid--3">
+      <div><div class="ease-box tap" data-ease><i></i></div><p class="logo-cap"><b>tap</b> 80 ms, ease out. Key press, toggle.</p></div>
+      <div><div class="ease-box out" data-ease><i></i></div><p class="logo-cap"><b>ui</b> 180-520 ms, ease out (quart). Panels, cards, rise in.</p></div>
+      <div><div class="ease-box in" data-ease><i></i></div><p class="logo-cap"><b>exit</b> ease in. Only for things that leave the screen.</p></div>
+    </div>
+    <div class="demo" style="margin-top:var(--s-5)">
+      <button class="b-key b-key--accent" id="wipe-btn">play wipe</button>
+      <button class="b-key b-key--pad" id="ease-btn">play easing</button>
+      <span class="b-comment">cover 450 ms, reveal 500 ms</span>
+    </div>
+  </section>
+
+  <section class="section" id="voice">
+    <div class="b-section-title"><span class="n">09</span> voice</div>
+    <h2 class="b-display">Talk like a player.</h2>
+    <p class="section__lead">Short, lowercase, a bit nerdy. We borrow words from games and terminals: levels, patches, quests, prompts. We are direct about money and never pushy.</p>
+    <div class="grid grid--2">
+      <div class="b-card"><div class="b-card__head">patterns <strong>// copy</strong></div><div class="b-card__body">
+        <dl class="b-table" style="margin:0">
+          <div><dt>update:</dt><dd style="margin:0">patch 1.2.0 // winter update</dd></div>
+          <div><dt>empty:</dt><dd style="margin:0">nothing here yet. press <span class="b-kbd">N</span> to make one.</dd></div>
+          <div><dt>error:</dt><dd style="margin:0">save failed. disk full. free some space and retry.</dd></div>
+          <div><dt>done:</dt><dd style="margin:0">saved. good good good.</dd></div>
+          <div><dt>store:</dt><dd style="margin:0">neon pack. 12 skins. $1.99, once.</dd></div>
+        </dl>
+      </div></div>
+      <div class="dodont" style="grid-template-columns:1fr">
+        <div class="do"><span class="b-kicker">say</span><ul><li>"saved."</li><li>"this pack is cosmetic. it does not change the game."</li><li>"level locked. beat level 4 to open it."</li></ul></div>
+        <div class="dont"><span class="b-kicker">never say</span><ul><li>"Oops! Something went wrong :("</li><li>"Upgrade now before it's too late!"</li><li>"Watch an ad to continue."</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="use">
+    <div class="b-section-title"><span class="n">10</span> use it</div>
+    <h2 class="b-display">Drop it in.</h2>
+    <p class="section__lead">Web apps link <code>bgsb.css</code>. Native apps and games (egui, Bevy, Godot) copy the token values from the table below. The names stay the same on every platform.</p>
+    <pre class="code"><span class="c">&lt;!-- web --&gt;</span>
+&lt;link rel="stylesheet" href="https://dotbgsb.github.io/design/bgsb.css"&gt;
+&lt;html <span class="a">data-surface="paper"</span>&gt;   <span class="c">// or leave it off for screen</span>
+&lt;button class="<span class="a">b-key b-key--accent</span>"&gt;play&lt;/button&gt;
+
+<span class="c">// rust (egui)</span>
+pub const MUSTARD: Color32 = Color32::from_rgb(<span class="a">0xE1, 0xAD, 0x01</span>);
+pub const SCREEN: Color32 = Color32::from_rgb(<span class="a">0x0D, 0x0E, 0x0F</span>);</pre>
+    <div class="demo-label">tokens</div>
+    <div style="overflow-x:auto"><table class="tokens" id="tokens"><thead><tr><th>token</th><th>value</th><th>use</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+</main>
+
+<footer class="foot"><div class="in">
+  <svg class="wm" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 240"><path fill="currentColor" transform="translate(-26.86 175.52) scale(0.22206)" d="M306 14Q267 14 239.0 -13.5Q211 -41 211 -81Q211 -121 239.0 -148.5Q267 -176 306 -176Q345 -176 373.0 -148.5Q401 -121 401 -81Q401 -41 373.0 -13.5Q345 14 306 14ZM968 14Q901 14 865.5 -12.5Q830 -39 813 -72H795V0H669V-700H795V-424H813Q833 -465 871.5 -487.5Q910 -510 968 -510Q1027 -510 1076.0 -480.0Q1125 -450 1155.0 -393.5Q1185 -337 1185 -257V-239Q1185 -158 1156.0 -101.5Q1127 -45 1078.0 -15.5Q1029 14 968 14ZM927 -106Q986 -106 1022.5 -143.0Q1059 -180 1059 -242V-254Q1059 -316 1022.5 -353.0Q986 -390 927 -390Q869 -390 832.0 -352.5Q795 -315 795 -254V-242Q795 -181 832.0 -143.5Q869 -106 927 -106ZM1371 200V80H1629Q1656 80 1656 50V-72H1638Q1623 -39 1588.5 -12.5Q1554 14 1483 14Q1422 14 1373.0 -15.5Q1324 -45 1295.0 -101.5Q1266 -158 1266 -239V-257Q1266 -337 1296.5 -393.5Q1327 -450 1377.5 -480.0Q1428 -510 1488 -510Q1548 -510 1583.5 -487.5Q1619 -465 1638 -424H1656V-496H1782V122Q1782 156 1760.5 178.0Q1739 200 1705 200ZM1524 -106Q1583 -106 1619.5 -143.5Q1656 -181 1656 -242V-254Q1656 -315 1619.5 -352.5Q1583 -390 1524 -390Q1466 -390 1429.0 -353.0Q1392 -316 1392 -254V-242Q1392 -180 1429.0 -143.0Q1466 -106 1524 -106ZM2154 14Q2077 14 2029.5 -11.0Q1982 -36 1957.5 -72.0Q1933 -108 1926 -142L2042 -180Q2050 -149 2076.0 -124.5Q2102 -100 2154 -100Q2201 -100 2218.5 -114.5Q2236 -129 2236 -146Q2236 -166 2215.0 -181.0Q2194 -196 2131 -201Q2048 -208 1998.0 -245.0Q1948 -282 1948 -352V-358Q1948 -407 1975.0 -441.0Q2002 -475 2045.0 -492.5Q2088 -510 2136 -510Q2199 -510 2240.0 -490.5Q2281 -471 2304.5 -442.0Q2328 -413 2338 -384L2224 -338Q2215 -365 2193.0 -380.5Q2171 -396 2136 -396Q2105 -396 2088.5 -384.5Q2072 -373 2072 -356Q2072 -332 2097.0 -322.0Q2122 -312 2188 -304Q2264 -296 2312.0 -258.5Q2360 -221 2360 -154V-148Q2360 -75 2306.0 -30.5Q2252 14 2154 14ZM2804 14Q2737 14 2701.5 -12.5Q2666 -39 2649 -72H2631V0H2505V-700H2631V-424H2649Q2669 -465 2707.5 -487.5Q2746 -510 2804 -510Q2863 -510 2912.0 -480.0Q2961 -450 2991.0 -393.5Q3021 -337 3021 -257V-239Q3021 -158 2992.0 -101.5Q2963 -45 2914.0 -15.5Q2865 14 2804 14ZM2763 -106Q2822 -106 2858.5 -143.0Q2895 -180 2895 -242V-254Q2895 -316 2858.5 -353.0Q2822 -390 2763 -390Q2705 -390 2668.0 -352.5Q2631 -315 2631 -254V-242Q2631 -181 2668.0 -143.5Q2705 -106 2763 -106Z"/></svg>
+  <span>bring good sh*t back</span>
+  <span><a href="https://github.com/dotbgsb">github.com/dotbgsb</a></span>
+</div></footer>
+
+<script src="site.js"></script>
+</body>
+</html>
